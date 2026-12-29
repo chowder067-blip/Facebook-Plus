@@ -97,7 +97,7 @@ jobs:
           ls -1 packages/*.ipa packages/*.deb
 
       - name: Publish draft release
-        uses: softprops/action-gh-release@v3
+        uses: actions/checkout@v7
         with:
           tag_name: v${{ steps.meta.outputs.version }}-${{ github.run_number }}
           name: Facebook Plus v${{ steps.meta.outputs.version }}
